@@ -1,0 +1,287 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    background-color: #222;
+}
+
+.logo {
+    color: white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color:  #00bcd4;
+    color: white;
+    padding: 60px;
+}
+
+.hero-text {
+    max-width: 50%;
+}
+
+.hero-text h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.hero-img img {
+    width: 300px;
+    height: 300px;
+    border-radius: 20px;
+
+}
+
+.btn {
+    background-color: #f4f8f8;
+    color:  #00bcd4;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    padding: 60px;
+    background-color: #f4f4f4;
+}
+
+.about-img img {
+    width: 250px;
+    border-radius: 10px;
+    margin-right: 40px;
+}
+
+.about-text h2 {
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.skills-visual {
+    padding: 100px 20px;
+    background: #eef6f8;
+    text-align: center;
+}
+
+.skills-visual h2 {
+    font-size: 36px;
+    margin-bottom: 60px;
+    font-weight: bold;
+}
+
+.skills-wrapper {
+    position: relative;
+    width: 650px;     
+    height: 450px;    
+    margin: auto;
+}
+
+.center-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #00bcd4;
+    color: white;
+    padding: 35px 60px;   
+    font-size: 26px;      
+    border-radius: 18px;
+    font-weight: bold;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.skill-bubble {
+    position: absolute;
+    padding: 14px 26px;   
+    border-radius: 25px;
+    color: white;
+    font-size: 16px;      
+    font-weight: bold;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.html {
+    background: #ff9800;
+    top: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.css {
+    background: #2196f3;
+    top: 140px;
+    left: 80px;
+}
+
+.python {
+    background: #4caf50;
+    top: 140px;
+    right: 60px;
+}
+
+.c {
+    background: #9c27b0;
+    bottom: 140px;
+    left: 90px;
+}
+
+.cpp {
+    background: #3f51b5;
+    bottom: 140px;
+    right: 90px;
+}
+
+.java {
+    background: #000;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.projects {
+  padding: 80px 10%;
+  background-color: #f4fbfd;
+  text-align: center;
+}
+
+.projects h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.project-intro {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 50px;
+}
+
+.project-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.project-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+  text-align: left;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+}
+
+.project-card h3 {
+  color: #00bcd4;
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.6;
+}
+
+.tech {
+  display: inline-block;
+  margin-top: 15px;
+  font-size: 12px;
+  font-weight: bold;
+  color: #fff;
+  background: #00bcd4;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+.contact {
+  padding: 80px 10%;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.contact h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.contact-intro {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.contact-details p {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.contact-details a {
+  color: #f4f7f7;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.social-links {
+  margin: 20px 0;
+}
+
+.social-links a {
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+.resume {
+  display: inline-block;
+  margin-top: 30px;
+  text-align: center;
+  padding: 12px 30px;
+  background-color: #00bcd4;
+  color: #ffffff;
+  border-radius: 30px;
+  font-size: 16px;
+  text-decoration: none;
+}
+
